@@ -1,4 +1,4 @@
-# mspm17naga-code
+# msprn17naga-code
 Mi perfil de presentación
 
 Soy OSCAR RICARDO CORDOVA MONDRAGON
