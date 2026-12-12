@@ -10,11 +10,11 @@ Aprendiendo **JavaScript y Python**.
 Desarrollando mi primer proyecto web:Umbrella Corp:https://msprn17naga-code.github.io/umbrellacorp/
 Interesado en el uso de IA para optimización, análisis y depuración de código.
 
-Tecnologías que estoy aprendiendo
-HTML/CSS
-JavaScript (en progreso)
-Git y GitHub
-Arduino (C++)
+### Tecnologías que estoy aprendiendo
+*HTML/CSS*
+*JavaScript (en progreso)*
+*Git y GitHub*
+*Arduino (C++)*
 
 Cómo contactarme:
 Correo:ocordovamondragon@gmail.com
