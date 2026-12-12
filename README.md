@@ -7,7 +7,7 @@ Soy estudiante de Ingeniería de Tecnologia De La Informacion y Comunicacion (1e
 
 Actualmente
 Aprendiendo JavaScript y Python.
-Desarrollando mi primer proyecto web:Umbrella Corp:https://github.com/mspm17naga-code/umbrellacorp
+Desarrollando mi primer proyecto web:Umbrella Corp:https://msprn17naga-code.github.io/umbrellacorp/
 Interesado en el uso de IA para optimización, análisis y depuración de código.
 
 Tecnologías que estoy aprendiendo
