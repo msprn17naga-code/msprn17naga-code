@@ -11,10 +11,10 @@ Desarrollando mi primer proyecto web:Umbrella Corp:https://msprn17naga-code.gith
 Interesado en el uso de IA para optimización, análisis y depuración de código.
 
 ### Tecnologías que estoy aprendiendo
-*HTML/CSS
-*JavaScript (en progreso)
-*Git y GitHub
-*Arduino (C++)
+* HTML/CSS
+* JavaScript (en progreso)
+* Git y GitHub
+* Arduino (C++)
 
 Cómo contactarme:
 Correo:ocordovamondragon@gmail.com
