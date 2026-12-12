@@ -1,7 +1,7 @@
 # msprn17naga-code
 Mi perfil de presentación
 
-#Me llamo OSCAR RICARDO CORDOVA MONDRAGON
+# Me llamo OSCAR RICARDO CORDOVA MONDRAGON
 
 Soy estudiante de Ingeniería de Tecnologia De La Informacion y Comunicacion (1er semestre) con gran interés en el desarrollo web, la Inteligencia Artificial y la creación de proyectos prácticos. Actualmente estoy construyendo mis bases en programación y mejorando mis habilidades día a día.
 
